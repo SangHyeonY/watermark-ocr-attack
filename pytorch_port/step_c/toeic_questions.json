@@ -2,36 +2,36 @@
   {
     "id": 101,
     "subject": "TOEIC",
-    "question": "He ( ) to school every day.",
-    "choices": ["go", "goes", "going", "gone"],
-    "answer_index": 1
+    "question": "Customer reviews indicate that many modern mobile devices are often unnecessarily ( ) .",
+    "choices": ["complication", "complicates", "complicate", "complicated"],
+    "answer_index": 3
   },
   {
     "id": 102,
     "subject": "TOEIC",
-    "question": "The report ( ) by the manager yesterday.",
-    "choices": ["reviewed", "review", "was reviewed", "reviewing"],
+    "question": "Jamal Nawzad has received top performance reviews ( ) he joined the sales department two years ago.",
+    "choices": ["despite", "except", "since", "during"],
     "answer_index": 2
   },
   {
     "id": 103,
     "subject": "TOEIC",
-    "question": "She has been working here ( ) five years.",
-    "choices": ["for", "since", "during", "at"],
-    "answer_index": 0
+    "question": "Gyeon Corporation's continuing education policy states that ( ) learning new skills enhances creativity and focus.",
+    "choices": ["regular", "regularity", "regulate", "regularly"],
+    "answer_index": 3
   },
   {
     "id": 104,
     "subject": "TOEIC",
-    "question": "Please submit the form ( ) Friday.",
-    "choices": ["until", "by", "in", "on"],
-    "answer_index": 1
+    "question": "Among ( ) recognized at the company awards ceremony were senior business analyst Natalie Obi and sales associate Peter Comeau.",
+    "choices": ["who", "whose", "they", "those"],
+    "answer_index": 3
   },
   {
     "id": 105,
     "subject": "TOEIC",
-    "question": "If it rains tomorrow, the event ( ) postponed.",
-    "choices": ["is", "was", "will be", "has been"],
-    "answer_index": 2
+    "question": "All clothing sold in Develyn's Boutique is made from natural materials and contains no ( ) dyes.",
+    "choices": ["immediate", "synthetic", "reasonable", "assumed"],
+    "answer_index": 1
   }
 ]
